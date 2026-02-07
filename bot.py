@@ -98,7 +98,7 @@ async def create_docx(text: str) -> BytesIO:
     doc.save(bio)
     bio.seek(0)
     return bio
-
+# Here is possible bag
 @router.message(F.photo | F.document)
 async def handle_file(message: Message):
     logging.info(f"Получен файл от {message.from_user.id}")
